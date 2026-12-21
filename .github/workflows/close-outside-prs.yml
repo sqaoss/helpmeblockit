@@ -1,0 +1,22 @@
+name: Close outside pull requests
+
+# pull_request_target runs with a write token, so this job must never check out or run PR code.
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  close:
+    if: ${{ !contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.pull_request.author_association) }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: >
+          gh pr close "$PR" --repo "$REPO"
+          --comment "Thanks, but this project doesn't accept outside contributions. See CONTRIBUTING.md. You're welcome to fork it under the MIT license."
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
