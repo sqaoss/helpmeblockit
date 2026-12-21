@@ -126,3 +126,11 @@ details[open] > summary {
 .blocked main {
   text-align: left;
 }
+footer {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 12px;
+}
+footer a {
+  color: inherit;
+}

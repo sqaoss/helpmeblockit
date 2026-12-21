@@ -12,6 +12,7 @@ Plain JavaScript ES modules, no build step: `src/` is the extension as shipped. 
 - `bun run e2e`: real headless Firefox via selenium-webdriver (`test/e2e`). `FIREFOX_BIN` overrides the macOS default path.
 - `bun run lint`: `biome check .` plus `web-ext lint -s src`
 - `bun run build`: AMO zip in `web-ext-artifacts/` (not committed)
+- `bun run sign`: submit to AMO as a listed add-on with `amo-metadata.json`; needs `WEB_EXT_API_KEY` / `WEB_EXT_API_SECRET` in the env, never in the repo
 - `bun run start`: Firefox with the extension loaded
 
 ## Layout
