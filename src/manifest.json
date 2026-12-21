@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "helpmeblockit",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Block sites behind a password that someone else holds.",
   "icons": { "48": "icon.svg", "96": "icon.svg" },
   "permissions": ["declarativeNetRequest", "storage", "alarms"],
