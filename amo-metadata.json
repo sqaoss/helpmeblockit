@@ -1,6 +1,8 @@
 {
   "categories": ["privacy-security"],
-  "summary": { "en-US": "Block sites behind a password that someone else holds. Ask them when you really need a site back." },
+  "summary": {
+    "en-US": "Block sites behind a password that someone else holds. Ask them when you really need a site back."
+  },
   "description": {
     "en-US": "helpmeblockit blocks the sites you choose. Someone you trust sets the password, so unblocking means asking them.\n\n- Add sites without a password; removing or unblocking needs it.\n- Unblock for 15 minutes, 1 hour or the rest of the day, then the block returns on its own.\n- The keyholder can unlock straight from the blocked page.\n- Works on Firefox for desktop and Android.\n\nNo data collection, no network requests. The password is stored only as a salted PBKDF2-SHA512 hash on your device. Blocking uses Firefox's built-in request rules, so nothing runs while you browse.\n\nIt is a commitment device, not a lock: anyone can still disable or remove it from the Add-ons page.\n\nMade by SQA & Automation SRL. Source: https://github.com/sqaoss/helpmeblockit"
   },
