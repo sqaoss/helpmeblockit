@@ -3,6 +3,8 @@
   "name": "helpmeblockit",
   "version": "1.0.0",
   "description": "Block sites behind a password that someone else holds.",
+  "author": "SQA & Automation SRL",
+  "homepage_url": "https://github.com/sqaoss/helpmeblockit",
   "icons": { "48": "icon.svg", "96": "icon.svg" },
   "permissions": ["declarativeNetRequest", "storage", "alarms"],
   "host_permissions": ["<all_urls>"],

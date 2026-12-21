@@ -51,6 +51,7 @@ bun run test    # unit tests
 bun run e2e     # end-to-end tests in a headless Firefox
 bun run lint    # Biome and Mozilla's add-on linter
 bun run build   # zip for AMO in web-ext-artifacts/
+bun run sign    # publish to AMO; needs WEB_EXT_API_KEY and WEB_EXT_API_SECRET
 ```
 
 The end-to-end tests look for Firefox at the macOS default path. Set `FIREFOX_BIN` to use another one. They set `MOZ_REMOTE_ALLOW_SYSTEM_ACCESS=1` for the test browser, because without it Firefox refuses WebDriver commands on extension pages.
@@ -61,4 +62,4 @@ Not accepting outside contributions. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). Made by SQA & Automation SRL.

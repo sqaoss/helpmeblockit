@@ -8,7 +8,8 @@
     "e2e": "bun test --timeout 60000 test/e2e",
     "lint": "biome check . && web-ext lint -s src",
     "build": "web-ext build -s src --overwrite-dest",
-    "start": "web-ext run -s src"
+    "start": "web-ext run -s src",
+    "sign": "web-ext sign -s src --channel listed --amo-metadata amo-metadata.json"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
