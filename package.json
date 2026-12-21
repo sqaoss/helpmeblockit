@@ -1,0 +1,18 @@
+{
+  "name": "helpmeblockit",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "bun test test/unit",
+    "e2e": "bun test --timeout 60000 test/e2e",
+    "lint": "biome check . && web-ext lint -s src",
+    "build": "web-ext build -s src --overwrite-dest",
+    "start": "web-ext run -s src"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "selenium-webdriver": "^4.55.0",
+    "web-ext": "^10.10.0"
+  }
+}
